@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Most Common Array Methods in JavaScript</title>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f5f7fa;
+        color: #333;
+        line-height: 1.6;
+    }
+    header {
+        background: linear-gradient(135deg, #4facfe, #00f2fe);
+        color: white;
+        padding: 20px;
+        text-align: center;
+        box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+        margin: 0;
+        font-size: 28px;
+    }
+    section {
+        max-width: 900px;
+        margin: 20px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    h2 {
+        color: #4facfe;
+        border-bottom: 2px solid #eee;
+        padding-bottom: 5px;
+    }
+    pre {
+        background: #f0f4f8;
+        padding: 10px;
+        border-radius: 8px;
+        overflow-x: auto;
+    }
+    code {
+        color: #e83e8c;
+        font-family: Consolas, monospace;
+    }
+    .note {
+        background: #e8f9e9;
+        border-left: 5px solid #4caf50;
+        padding: 10px;
+        margin-bottom: 15px;
+        border-radius: 6px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Most Common Array Methods in JavaScript</h1>
+    <p>Beginner to Advanced Level Guide</p>
+</header>
+
+<section>
+    <div class="note">
+        Arrays are special objects in JavaScript that store multiple values in a single variable.  
+        JavaScript provides many built-in methods to manipulate arrays efficiently.
+    </div>
+
+    <h2>1. <code>push()</code> – Add to End</h2>
+    <p>Adds one or more elements to the end of an array.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana"];
+fruits.push("Orange");
+console.log(fruits); // ["Apple", "Banana", "Orange"]
+    </code></pre>
+
+    <h2>2. <code>pop()</code> – Remove from End</h2>
+    <p>Removes the last element from an array and returns it.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+let last = fruits.pop();
+console.log(last); // "Orange"
+console.log(fruits); // ["Apple", "Banana"]
+    </code></pre>
+
+    <h2>3. <code>unshift()</code> – Add to Start</h2>
+    <p>Adds one or more elements to the beginning of an array.</p>
+    <pre><code>
+let fruits = ["Banana"];
+fruits.unshift("Apple");
+console.log(fruits); // ["Apple", "Banana"]
+    </code></pre>
+
+    <h2>4. <code>shift()</code> – Remove from Start</h2>
+    <p>Removes the first element from an array and returns it.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana"];
+let first = fruits.shift();
+console.log(first); // "Apple"
+console.log(fruits); // ["Banana"]
+    </code></pre>
+
+    <h2>5. <code>concat()</code> – Merge Arrays</h2>
+    <p>Joins two or more arrays and returns a new array.</p>
+    <pre><code>
+let arr1 = [1, 2];
+let arr2 = [3, 4];
+let result = arr1.concat(arr2);
+console.log(result); // [1, 2, 3, 4]
+    </code></pre>
+
+    <h2>6. <code>slice()</code> – Copy Portion</h2>
+    <p>Returns a shallow copy of a portion of an array.</p>
+    <pre><code>
+let numbers = [1, 2, 3, 4, 5];
+let part = numbers.slice(1, 4);
+console.log(part); // [2, 3, 4]
+    </code></pre>
+
+    <h2>7. <code>splice()</code> – Add/Remove Anywhere</h2>
+    <p>Changes the contents of an array by removing or adding elements.</p>
+    <pre><code>
+let numbers = [1, 2, 3, 4];
+numbers.splice(2, 1, 99); 
+console.log(numbers); // [1, 2, 99, 4]
+    </code></pre>
+
+    <h2>8. <code>indexOf()</code> & <code>lastIndexOf()</code></h2>
+    <p>Finds the index of an element. Returns -1 if not found.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana", "Apple"];
+console.log(fruits.indexOf("Apple")); // 0
+console.log(fruits.lastIndexOf("Apple")); // 2
+    </code></pre>
+
+    <h2>9. <code>includes()</code> – Check Existence</h2>
+    <p>Returns <code>true</code> if an element exists in the array.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana"];
+console.log(fruits.includes("Banana")); // true
+    </code></pre>
+
+    <h2>10. <code>forEach()</code> – Loop Through</h2>
+    <p>Executes a function for each element.</p>
+    <pre><code>
+let numbers = [1, 2, 3];
+numbers.forEach(num => console.log(num * 2));
+// Output: 2, 4, 6
+    </code></pre>
+
+    <h2>11. <code>map()</code> – Transform Array</h2>
+    <p>Creates a new array by applying a function to each element.</p>
+    <pre><code>
+let numbers = [1, 2, 3];
+let doubled = numbers.map(num => num * 2);
+console.log(doubled); // [2, 4, 6]
+    </code></pre>
+
+    <h2>12. <code>filter()</code> – Filter Elements</h2>
+    <p>Creates a new array with elements that pass a condition.</p>
+    <pre><code>
+let numbers = [1, 2, 3, 4];
+let evens = numbers.filter(num => num % 2 === 0);
+console.log(evens); // [2, 4]
+    </code></pre>
+
+    <h2>13. <code>reduce()</code> – Reduce to Single Value</h2>
+    <p>Executes a reducer function on each element to get a single result.</p>
+    <pre><code>
+let numbers = [1, 2, 3, 4];
+let sum = numbers.reduce((total, num) => total + num, 0);
+console.log(sum); // 10
+    </code></pre>
+
+    <h2>14. <code>find()</code> & <code>findIndex()</code></h2>
+    <p>Returns the first matching element or its index.</p>
+    <pre><code>
+let numbers = [5, 12, 8, 130];
+console.log(numbers.find(num => num > 10)); // 12
+console.log(numbers.findIndex(num => num > 10)); // 1
+    </code></pre>
+
+    <h2>15. <code>sort()</code> – Sort Array</h2>
+    <p>Sorts elements in place. Default is lexicographical order.</p>
+    <pre><code>
+let fruits = ["Banana", "Apple", "Orange"];
+fruits.sort();
+console.log(fruits); // ["Apple", "Banana", "Orange"]
+
+let numbers = [40, 1, 5, 200];
+numbers.sort((a, b) => a - b);
+console.log(numbers); // [1, 5, 40, 200]
+    </code></pre>
+
+    <h2>16. <code>reverse()</code> – Reverse Order</h2>
+    <p>Reverses the order of array elements.</p>
+    <pre><code>
+let numbers = [1, 2, 3];
+numbers.reverse();
+console.log(numbers); // [3, 2, 1]
+    </code></pre>
+
+    <h2>17. <code>flat()</code> – Flatten Array</h2>
+    <p>Flattens nested arrays into a single array.</p>
+    <pre><code>
+let arr = [1, [2, [3, 4]]];
+console.log(arr.flat(2)); // [1, 2, 3, 4]
+    </code></pre>
+
+    <h2>18. <code>join()</code> – Convert to String</h2>
+    <p>Joins all elements into a string with a separator.</p>
+    <pre><code>
+let fruits = ["Apple", "Banana", "Orange"];
+console.log(fruits.join(" - ")); // "Apple - Banana - Orange"
+    </code></pre>
+
+    <h2>19. <code>some()</code> & <code>every()</code></h2>
+    <p>Tests if any or all elements pass a condition.</p>
+    <pre><code>
+let numbers = [1, 2, 3, 4];
+console.log(numbers.some(num => num > 3)); // true
+console.log(numbers.every(num => num > 0)); // true
+    </code></pre>
+</section>
+
+</body>
+</html>

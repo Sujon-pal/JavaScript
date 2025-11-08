@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JavaScript Arrays - Easy to Advanced</title>
+<script src="script.js"></script>
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: #f7faff;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+    header {
+        background: linear-gradient(45deg, #007bff, #00c6ff);
+        padding: 20px;
+        color: white;
+        text-align: center;
+        font-size: 1.5em;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    main {
+        padding: 20px;
+        max-width: 900px;
+        margin: auto;
+    }
+    section {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    h2 {
+        color: #007bff;
+    }
+    pre {
+        background: #1e1e1e;
+        color: #00ff9d;
+        padding: 10px;
+        border-radius: 6px;
+        overflow-x: auto;
+        font-size: 0.95em;
+    }
+    ul {
+        line-height: 1.8;
+    }
+</style>
+</head>
+<body>
+
+<header>JavaScript Arrays — From Beginner to Advanced</header>
+
+<main>
+
+<section>
+<h2>1. What is an Array?</h2>
+<p>An array is like a box with many compartments. Each compartment stores a value, and you can find them by their <b>index number</b> (starting from 0).</p>
+<pre>
+// Creating an array
+let fruits = ["Apple", "Banana", "Mango"];
+console.log(fruits[0]); // Apple
+</pre>
+</section>
+
+<section>
+<h2>2. How to Create Arrays</h2>
+<ul>
+<li>Using square brackets <code>[]</code></li>
+<li>Using the <code>new Array()</code> constructor</li>
+</ul>
+<pre>
+let nums = [1, 2, 3];
+let colors = new Array("Red", "Green", "Blue");
+</pre>
+</section>
+
+<section>
+<h2>3. Checking Array Type</h2>
+<p>In JavaScript, arrays are a type of object. Use <code>Array.isArray()</code> to check.</p>
+<pre>
+console.log(typeof []); // "object"
+console.log(Array.isArray([])); // true
+</pre>
+</section>
+
+<section>
+<h2>4. Accessing and Changing Values</h2>
+<pre>
+let animals = ["Cat", "Dog", "Elephant"];
+console.log(animals[1]); // Dog
+animals[1] = "Tiger";    // Change value
+console.log(animals);    // ["Cat", "Tiger", "Elephant"]
+</pre>
+</section>
+
+<section>
+<h2>5. Adding Elements</h2>
+<pre>
+let numbers = [1, 2, 3];
+numbers.push(4);      // Add at end
+numbers.unshift(0);   // Add at start
+numbers.splice(2, 0, 1.5); // Insert at position 2
+console.log(numbers); // [0, 1, 1.5, 2, 3, 4]
+</pre>
+</section>
+
+<section>
+<h2>6. Removing Elements</h2>
+<pre>
+let arr = [0, 1, 1.5, 2, 3, 4];
+arr.pop();   // Remove last
+arr.shift(); // Remove first
+arr.splice(1, 2); // Remove 2 items starting at index 1
+console.log(arr);
+</pre>
+</section>
+
+<section>
+<h2>7. Arrays with Mixed Data Types</h2>
+<pre>
+let mixed = [42, "hello", true, {name: "Sujon"}, [1, 2], () => "Hi!"];
+console.log(mixed);
+</pre>
+</section>
+
+<section>
+<h2>8. Useful Array Methods</h2>
+<pre>
+// map() - create new array from old one
+let nums = [1, 2, 3];
+let doubled = nums.map(n => n * 2);
+
+// filter() - get values that match condition
+let even = nums.filter(n => n % 2 === 0);
+
+// reduce() - combine values into one
+let sum = nums.reduce((total, n) => total + n, 0);
+
+console.log(doubled, even, sum);
+</pre>
+</section>
+
+<section>
+<h2>9. Key Points to Remember</h2>
+<ul>
+<li>Arrays start at index 0</li>
+<li>Can store different types of data</li>
+<li>Use <code>push()</code> and <code>unshift()</code> to add values</li>
+<li>Use <code>pop()</code> and <code>shift()</code> to remove values</li>
+<li>Use <code>map()</code>, <code>filter()</code>, and <code>reduce()</code> for powerful operations</li>
+</ul>
+</section>
+
+</main>
+
+</body>
+</html>
